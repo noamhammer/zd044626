@@ -12,6 +12,7 @@ zendesk.account_setting {
   }
   tickets = {
     agent_ticket_deletion = false
+    view_deleted_tickets_for_agents = true
     list_newest_comments_first = true
     collaboration = false
     private_attachments = false
@@ -194,6 +195,8 @@ You are a follower on this request ({{ticket.id}}). {{ticket.follower_reply_type
     commerce_skills_non_shopify_eap_enabled = false
     voice_copilot_auto_assist_eap_tos_accepted = false
     voice_copilot_auto_assist_eap_enabled = false
+    workspace_builder_eap_tos_accepted = false
+    workspace_builder_eap_enabled = false
   }
   groups = {
     check_group_name_uniqueness = true
@@ -326,6 +329,7 @@ You are a follower on this request ({{ticket.id}}). {{ticket.follower_reply_type
     data_masking_configured_in_roles = false
     agent_task_lists = false
     approvals_activated = true
+    private_approval_attachments = false
     has_ever_used_approvals = true
     has_ever_used_tasks = false
     benchmark_opt_out = false
@@ -374,6 +378,7 @@ Please choose your issue below
     multi_lookup_fields = 2
     max_users_per_shared_identity = {
       email = 100
+      phone_number = 100
     }
     it_asset_management = {
       asset_count = 1000000

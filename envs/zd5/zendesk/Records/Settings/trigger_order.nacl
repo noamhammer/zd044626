@@ -14,6 +14,7 @@ zendesk.trigger_order {
         zendesk.trigger.instance.ref_test@s,
         zendesk.trigger.instance.NH___trigger___Webform___set_Health_status_and_score_for@sbssbssbssssss,
         zendesk.trigger.instance.HA___trigger___Email___set_Health_status_and_explanation_for_trigger@sbssbssbsssssss,
+        zendesk.trigger.instance.webhook_test@s,
       ]
       inactive = [
       ]
