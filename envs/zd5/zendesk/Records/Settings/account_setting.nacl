@@ -195,6 +195,8 @@ You are a follower on this request ({{ticket.id}}). {{ticket.follower_reply_type
     commerce_skills_non_shopify_eap_enabled = false
     voice_copilot_auto_assist_eap_tos_accepted = false
     voice_copilot_auto_assist_eap_enabled = false
+    cov2_vector_search_eap_tos_accepted = false
+    cov2_vector_search_eap_enabled = false
     workspace_builder_eap_tos_accepted = false
     workspace_builder_eap_enabled = false
   }
@@ -265,6 +267,7 @@ You are a follower on this request ({{ticket.id}}). {{ticket.follower_reply_type
     end_user_phone_number_validation = false
     have_gravatars_enabled = true
     shared_email_creation_enabled = false
+    shared_phone_creation_enabled = false
   }
   screencast = {
     enabled_for_tickets = false
