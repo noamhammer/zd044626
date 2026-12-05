@@ -21,4 +21,5 @@ zendesk.custom_object_field stagingtest__relatedtomyself {
     zendesk.custom_object.instance.stagingtest,
   ]
   _alias = "relatedtomyself"
+  can_update = true
 }

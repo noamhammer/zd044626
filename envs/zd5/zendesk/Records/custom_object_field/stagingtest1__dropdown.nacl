@@ -14,4 +14,5 @@ zendesk.custom_object_field stagingtest1__dropdown {
     zendesk.custom_object.instance.stagingtest1,
   ]
   _alias = "dropdown"
+  can_update = true
 }

@@ -169,8 +169,6 @@ You are a follower on this request ({{ticket.id}}). {{ticket.follower_reply_type
     lisbon_theme_eap_enabled = false
     ai_agents_autoserve_eap_tos_accepted = false
     ai_agents_autoserve_eap_enabled = false
-    iap_admin_copilot_action_flows_eap_tos_accepted = false
-    iap_admin_copilot_action_flows_eap_enabled = false
     apps_mtls_eap_tos_accepted = false
     apps_mtls_eap_enabled = false
     advanced_action_flows_eap_tos_accepted = false
@@ -199,6 +197,12 @@ You are a follower on this request ({{ticket.id}}). {{ticket.follower_reply_type
     cov2_vector_search_eap_enabled = false
     workspace_builder_eap_tos_accepted = false
     workspace_builder_eap_enabled = false
+    shopping_assistant_eap_tos_accepted = false
+    shopping_assistant_eap_enabled = false
+    wfm_data_eap_tos_accepted = false
+    wfm_data_eap_enabled = false
+    admin_copilot_ask_ai_studio_eap_tos_accepted = false
+    admin_copilot_ask_ai_studio_eap_enabled = false
   }
   groups = {
     check_group_name_uniqueness = true
@@ -501,6 +505,7 @@ Please choose your issue below
   messaging = {
     messaging_end_session = false
     commerce_agent_enabled = false
+    shopping_assistant_enabled = false
   }
   it_asset_management = {
     enabled = true
@@ -519,6 +524,25 @@ Please choose your issue below
   }
   has_org_hierarchy = false
   org_hierarchy_enabled = false
+  organizations = {
+    multiple_organizations = {
+      enabled = true
+      eligible = true
+    }
+    default_ticket_assignment = {
+      enabled = true
+      eligible = false
+    }
+    hierarchy = {
+      enabled = false
+      eligible = false
+    }
+    domain_mapping_blocklist = {
+      enabled = false
+      eligible = true
+      blocklist = ""
+    }
+  }
   surveys = {
     theming_integration_enabled = false
   }
@@ -572,6 +596,7 @@ Please choose your issue below
 '''
     multi_recipient_email_tickets = false
     email_voice_ai_agent_comments = true
+    email_hc_ai_agent_comments = true
   }
   side_conversations = {
     email_channel = true
